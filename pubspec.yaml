@@ -41,7 +41,7 @@ dependencies:
   path: ^1.9.1
   camera: ^0.12.1
   image: ^4.13.1
-  flutter_svg: ^2.3.0
+  flutter_svg: ^2.5.1
 
   # location
   google_maps_flutter: ^2.19.0
