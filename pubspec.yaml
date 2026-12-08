@@ -39,7 +39,7 @@ dependencies:
   # camera and image picker deps
   image_picker: ^1.2.4
   path: ^1.9.1
-  camera: ^0.12.1
+  camera: ^0.12.2
   image: ^4.13.1
   flutter_svg: ^2.5.1
 
