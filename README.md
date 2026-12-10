@@ -25,8 +25,15 @@ stories with images and descriptions. The app provides authentication features,
 story browsing, and creation capabilities with a modern, responsive UI that
 supports both mobile and desktop platforms. Currently build for mobile and web platform.
 
+**This project was developed for educational and portfolio purposes only.**
+
 [![codecov](https://codecov.io/github/waffiqaziz/storyzz/graph/badge.svg?token=KYFE69ZHVN)](https://codecov.io/github/waffiqaziz/storyzz)
 [![Flutter Version](https://img.shields.io/badge/flutter-v3.47.7-blue?logo=flutter&logoColor=white)](https://github.com/flutter/flutter/blob/main/CHANGELOG.md#3477)
+
+## 📌 API Attribution
+
+This project use API provided by [Dicoding Indonesia](https://dicoding.com/).
+All rights to the API and its associated resources belong to [Dicoding Indonesia](https://dicoding.com/).
 
 ## ✨ Features
 
@@ -248,16 +255,3 @@ This application use several API's:
   />
 </p>
 </details>
-
-## License
-
-[Apache Version 2.0](LICENSE)
-
-```text
-Copyright 2025-2026 Waffiq Aziz
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
