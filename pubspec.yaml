@@ -21,7 +21,7 @@ dependencies:
   shared_preferences: ^2.5.6
 
   # state management
-  provider: ^6.1.5+1
+  provider: ^6.1.6
 
   # networking
   http: ^1.6.0
